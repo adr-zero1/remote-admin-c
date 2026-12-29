@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.so
+*.deb
+/server
+/client
+hackedyou
+
+# Compiled binaries staged inside the .deb tree
+malware/usr/bin/client
+malware/usr/local/lib/*.so
+
+# macOS
+.DS_Store
+**/.DS_Store
